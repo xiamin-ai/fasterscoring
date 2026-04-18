@@ -399,7 +399,7 @@ class ModelScoring:
         if 'basescore' in var_bins_score:
             base_score = var_bins_score['basescore'].get('None', 0.0)
             score_dict['basescore'] = np.array([base_score] * len(df))
-            score_calc_cols = ['basescore'] + x_cols_list
+            score_calc_cols = ['basescore'] + list(x_cols_list)
         else:
             score_calc_cols = x_cols_list
         
